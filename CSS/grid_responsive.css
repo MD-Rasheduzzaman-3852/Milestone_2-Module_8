@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+}
+.container{
+    height:80%;
+    width: 80%;
+    margin: auto;
+    border: 1px solid red;
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    grid-template-rows:repeat(6,100px) ;
+    gap: 5px;
+
+}
+img{
+    width: 100%;
+    height: 100%;
+}
+.Big_Container{
+    grid-column:span 6;
+    grid-row: span 2;
+   
+}
+.Most_common{
+    grid-column: span 2;
+    grid-row: span 2;
+}
+.One_stand{
+    grid-column: span 2;
+    grid-row: span 1;
+}
+.one_one3{
+    grid-row: 6/7;
+    grid-column: -5/-4;
+}
+.one_one4{
+    grid-row: 6/7;
+    grid-column: -4/-3;
+}
